@@ -66,6 +66,9 @@ if not os.path.exists("temp"):
 bot_thread = threading.Thread(target=iniciar_bot)
 bot_thread.start()
 
-# 🌐 Iniciar servidor Flask
+# 🌐 Iniciar servidor Flask en Render
 if __name__ == '__main__':
-    app.run(port=5000)
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
+
+

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Enviar Comunicado</title>
+</head>
+<body>
+  <h1>Comunicado a Discord</h1>
+  <form action="/enviar" method="POST" enctype="multipart/form-data">
+    <label for="channel_id">ID del canal de Discord:</label><br>
+    <input type="text" name="channel_id" placeholder="Ej. 123456789012345678" required><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea name="mensaje" rows="5" cols="40" placeholder="Escribí el comunicado aquí"></textarea><br>
+
+    <label for="documento">Adjuntar archivo (opcional):</label><br>
+    <input type="file" name="documento"><br><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
